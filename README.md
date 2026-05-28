@@ -1,4 +1,4 @@
-# Frontend Mentor - Todo List App
+# Todo List App
 
 This is a custom Todo List App project inspired by real-world task management applications. This project was built to practice JavaScript DOM manipulation, form handling, dynamic rendering, and state management using Vanilla JavaScript.
 
@@ -115,4 +115,3 @@ let deletingTaskId = null;
 # Author
 
 - GitHub - [aditiyas10](https://github.com/aditiyas10)
-# todoList-App
